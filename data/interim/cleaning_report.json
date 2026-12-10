@@ -1,0 +1,12 @@
+{
+  "players_with_ids": 118,
+  "match_ids": 9361,
+  "missing_match_file": 2,
+  "rows_loaded": 9359,
+  "dropped_not_ranked_solo": 0,
+  "dropped_remake_short": 301,
+  "dropped_not_complete": 0,
+  "dropped_duplicate": 0,
+  "rows_final": 9058,
+  "players_final": 118
+}
