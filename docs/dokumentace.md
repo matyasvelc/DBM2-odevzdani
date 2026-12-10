@@ -359,6 +359,16 @@ méně komunikace.
   frustrace, ale i racionální reakce na meta nebo složení týmu.
 * **Duo partneři.** API neříká, zda hráč hrál sám, nebo s kamarádem.
 * **Krátká historie.** Známe jen posledních 80 her, takže série na začátku jsou useknuté.
+* **Sessions jen z ranked her.** Stahujeme jen frontu Ranked Solo/Duo. Pokud hráč mezi
+  dvěma rankedy hrál normálku, ARAM nebo Flex, nevidíme to: session se tím může rozdělit,
+  nebo naopak dvě ranked hry spojit „přes“ jinou hru. Citlivostní analýza prahů 20–60 minut
+  to pokrývá jen částečně; přesnější by bylo stáhnout hry ze všech front.
+* **Mnoho variant testu.** Efekt jsme počítali v řadě variant (délka série k = 1/2/3, série
+  v session i v celé historii, dva baseliny, čtyři prahy session, dva indexy výkonu).
+  Holmova korekce pokrývá jen popisný krok 1. Závěr proto nestavíme na jednotlivé
+  p-hodnotě (např. p = 0,046), ale na tom, že všechny varianty ukazují stejný směr a
+  interval spolehlivosti vylučuje velký pokles. Čistší by bylo předem určit jeden hlavní
+  test (série v session, k = 2) a ostatní brát jako explorativní.
 * **Zobecnění.** Výsledky platí pro jeden tier, jeden server a jedno období, a to pro
   hráče z prvních dvou stránek žebříčku každé divize (kap. 2).
 * **Hlavní role** (`is_main_position`) je nejčastější pozice hráče spočítaná z celé
